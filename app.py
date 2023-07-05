@@ -5,6 +5,8 @@ import numpy as np
 import xgboost
 from xgboost import XGBRegressor
 
+import utils.transport
+import utils.session
 pipe = pickle.load(open('pipe.pkl', 'rb'))
 
 teams = ['Australia',
